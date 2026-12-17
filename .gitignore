@@ -1,0 +1,6 @@
+node_modules/
+*.log
+*.tgz
+.dsh-state-rewind/
+.DS_Store
+Thumbs.db

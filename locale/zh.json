@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SQLite 状态时光机",
+    "description": "为当前工作区保存 SQLite 状态检查点。每次其他模型工具调用前，若发现本地数据库状态变化就自动留存快照。可让助手调用 state_rewind，或直接输入 /state-rewind，使用 status、checkpoint [备注]、list、restore <id>、delete <id> --yes。删除会永久移除检查点，命令行需显式加 --yes，工具调用需传 confirm: true。恢复前会校验快照并先保存当前 SQLite 状态，再通过 SQLite 在线备份写回。检查点可能仅部分覆盖，结果会列出提醒。只覆盖本地 SQLite 文件，不包含 PostgreSQL、Redis、其他服务、工作区文件或外部请求。快照保存在 DSH 主目录下，不写入项目。"
+  }
+}

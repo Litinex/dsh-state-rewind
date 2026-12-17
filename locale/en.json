@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "State rewind",
+    "description": "Keeps SQLite state checkpoints for the current workspace. Before other model tool calls, it snapshots detected local databases whenever their state changed. Ask the assistant to use state_rewind, or run /state-rewind, with status, checkpoint [label], list, restore <id>, or delete <id> --yes. Restore validates the snapshot, saves the current SQLite state first, and uses SQLite's online backup. Only local SQLite files are covered; PostgreSQL, Redis, other services, workspace files and external requests are not. Snapshots are stored under the DSH home directory, not in the project. Tool and command responses are currently in Chinese."
+  }
+}

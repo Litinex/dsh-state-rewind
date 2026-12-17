@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="sr-db-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b82c4"/>
+      <stop offset="1" stop-color="#1d4f91"/>
+    </linearGradient>
+  </defs>
+  <path d="M9 11.2v12.6c0 1.9 4 3.4 9 3.4s9-1.5 9-3.4V11.2z" fill="url(#sr-db-body)"/>
+  <path d="M9 15.5c2.1 1.5 5.3 2.3 9 2.3s6.9-.8 9-2.3v3.1c-2.1 1.5-5.3 2.3-9 2.3s-6.9-.8-9-2.3z" fill="#8ec5ee" opacity=".75"/>
+  <ellipse cx="18" cy="11.2" rx="9" ry="3.5" fill="#62a9df"/>
+  <ellipse cx="18" cy="11.2" rx="5.4" ry="1.9" fill="#1d4f91" opacity=".55"/>
+  <path d="M7.4 22.4a10.2 10.2 0 0 1-1.2-8.3" fill="none" stroke="#d78a24" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M3.3 13.4l2.7 1.3.8-2.9" fill="none" stroke="#d78a24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26.9 24.1c1.8-1.7 3-3.9 3.4-6.4" fill="none" stroke="#f0ad45" stroke-width="2" stroke-linecap="round"/>
+</svg>
