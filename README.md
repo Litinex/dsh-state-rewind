@@ -12,7 +12,26 @@
 
 ## 安装
 
-这是一个可安装的本地 DSH bundle，要求运行中的 DeepSeek Harness 为 `0.3.0-rc.3` 或兼容的 0.3.x。克隆或下载本仓库后，打开 DeepSeek Harness 的 **插件 → 添加插件**，选择本目录，再启用。也可以把仓库目录交给插件管理器安装。
+这是一个可安装的本地 DSH bundle，要求运行中的 DeepSeek Harness 为 `0.3.0-rc.3` 或兼容的 0.3.x。
+
+### 方式一：下载 Release 发布包
+
+1. 打开 [Releases](https://github.com/Litinex/dsh-state-rewind/releases)，在 `v0.1.0` 下下载 `dsh-state-rewind-0.1.0.tgz`。
+2. 解压下载的文件，会得到包含 `package.json`、`index.js`、`lib/` 等文件的 `package` 目录。
+3. 打开 DeepSeek Harness 的 **插件 → 添加插件**，选择解压出的目录，安装后启用 **SQLite 状态时光机**。
+
+PowerShell 解压示例：
+
+```powershell
+mkdir "$HOME\dsh-state-rewind-0.1.0" -Force
+tar -xzf "$HOME\Downloads\dsh-state-rewind-0.1.0.tgz" -C "$HOME\dsh-state-rewind-0.1.0"
+# 然后在「插件 → 添加插件」选择：
+# $HOME\dsh-state-rewind-0.1.0\package
+```
+
+### 方式二：使用仓库源码
+
+在 GitHub 页面选择 **Code → Download ZIP**，或克隆 `main` 分支后，打开 **插件 → 添加插件**，选择仓库目录（含 `package.json` 的那一层），再启用。
 
 ## 使用
 
